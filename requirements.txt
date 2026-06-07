@@ -1,0 +1,6 @@
+pandas
+requests
+streamlit
+plotly
+kaleido
+reportlab
